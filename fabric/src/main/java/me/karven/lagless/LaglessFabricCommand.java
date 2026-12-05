@@ -7,6 +7,8 @@ import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.TextColor;
+import net.minecraft.server.permissions.PermissionCheck;
+import net.minecraft.server.permissions.PermissionProviderCheck;
 import net.minecraft.server.permissions.Permissions;
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
@@ -38,7 +40,7 @@ public class LaglessFabricCommand {
 
     private static final Builder ROOT_COMMAND =
             Builder.builder("lagless")
-                    .requires(source -> source.permissions().hasPermission(Permissions.COMMANDS_OWNER))
+                    .requires(new PermissionProviderCheck<>(new PermissionCheck.Require(Permissions.COMMANDS_OWNER)))
                     .next(RELOAD_COMMAND);
 
     public static LiteralArgumentBuilder<CommandSourceStack> getRootCommand() {

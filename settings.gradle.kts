@@ -10,7 +10,7 @@ pluginManagement {
 	}
 
 	plugins {
-		id("net.fabricmc.fabric-loom") version "1.18-SNAPSHOT"
+		id("net.fabricmc.fabric-loom") version "1.19-SNAPSHOT"
 	}
 }
 

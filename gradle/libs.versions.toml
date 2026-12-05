@@ -1,8 +1,8 @@
 [versions]
 # libraries
-minecraft = "26.3"
-fabricLoader = "0.19.5"
-fabricApi = "0.161.0+26.3"
+minecraft = "26.4-rc-1"
+fabricLoader = "0.20.1"
+fabricApi = "0.169.0+26.4"
 configurate = "4.2.0"
 
 # plugins
